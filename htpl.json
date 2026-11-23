@@ -1,0 +1,6 @@
+{
+  "description": "HTTP client over fetch(): get, post, get_json, post_json.",
+  "main": "gadget.htpl",
+  "name": "http-client",
+  "version": "0.1.0"
+}
