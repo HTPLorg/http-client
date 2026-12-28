@@ -1,6 +1,7 @@
 {
   "description": "HTTP client over fetch(): get, post, get_json, post_json.",
+  "license": "LicenseRef-MITNC-1.0",
   "main": "gadget.htpl",
   "name": "http-client",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
