@@ -51,7 +51,7 @@ http-client 0.1.1 - thin wrapper over the fetch() builtin.
       An HTTP error status (404, 500, ...) does NOT throw - get /
       post / post_json return the object with ok=false and the
       status, so callers must check ok or status themselves.
-      Behaviour change 2026-11-23 (Phase 20): fetch() itself now
+      Behaviour note: fetch() itself now
       returns ok (true for 2xx), so _wrap passes res.ok through
       instead of recomputing it from the status - same public API,
       same results.
